@@ -1,9 +1,0 @@
-{
-  "name": "huckbourne",
-  "main": "worker.js",
-  "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
-  "durable_objects": { "bindings": [{ "name": "VILLAGE", "class_name": "Village" }] },
-  // SQLite-backed classes are the kind the free plan allows
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Village"] }]
-}
